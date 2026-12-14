@@ -112,6 +112,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .tags li { font-size: .82rem; font-weight: 600; color: var(--accent-dark); background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; }
 .link { font-weight: 600; text-decoration: none; margin-top: auto; }
 .link:hover { text-decoration: underline; }
+.links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.links .link { margin-top: 0; }
 .project-soon { opacity: .96; }
 .soon-img { display: grid; place-items: center; min-height: 220px; background: repeating-linear-gradient(135deg, #f1f5f9, #f1f5f9 12px, #eef2f7 12px, #eef2f7 24px); }
 .soon-img svg { width: 55%; max-width: 260px; }
